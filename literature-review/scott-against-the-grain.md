@@ -38,6 +38,7 @@ The corollary, developed at length in *The Art of Not Being Governed*, is that e
 - Whatever he says about **New Guinea specifically**, if anything — this is the direct test of card 344.
 - His treatment of pastoralists and mobility, for the Comanche read-across.
 - The "barbarians as refugees" material, for the Anti-Hero chapter's reframe.
+- The Pollan potato-servant passage ("who domesticated whom") — exact wording, page, and the endnote. Does it cite a Pollan weeding passage, or the *Botany of Desire* bumblebee introduction? Card 367.
 
 ---
 
