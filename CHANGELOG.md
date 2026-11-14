@@ -2,6 +2,16 @@
 
 Version history for *Geography as Destiny*. Each version corresponds to a git tag and a built epub. The colophon and title page of the epub display the version that built them.
 
+## v6.1.0 — 2026-11-14
+
+**Minor: the prologue's MCP paragraph now tells readers how to use the knowledge base while they read, not only that it exists. Interior stays at 424 pages.**
+
+The prologue already mentioned that davestanton.com/book exposes every card, chapter and source through MCP. It presented this as a way to cross-examine the argument. The paragraph now leads with something more practical: connecting the MCP is the closest a reader can come to reading the book the way it was written. It names the assistants (Claude, ChatGPT, or another that supports MCP), points to the setup instructions on the site, and describes the practice. Keep the conversation open while reading or listening, and ask what comes up when it comes up: what a term means, where a claim came from, whether a thought is the one the book is about to make. The reader doesn't have to find the right card, because the assistant already has all of them.
+
+One claim is deliberately conditional. The MCP supplies the book. Anything the assistant knows about the reader comes from the reader's own assistant memory, so the paragraph says *if* the assistant knows something about you, it can answer with examples from your own world.
+
+This is a minor release because it is new material in the existing structure, not a correction. The page count is unchanged at 424, so the v6.0.2 position on the cover still holds: the printed book is v6.0.0 at 422 pages, and the next KDP upload needs a cover rebuild to 1.060in.
+
 ## v6.0.2 — 2026-11-02
 
 **Patch: Appendix A gains entry 21, on the enclosure of knowledge as the extractable frontier contracts. Interior grows to 424 pages — the first build to diverge from the printed edition.**
