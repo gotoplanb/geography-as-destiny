@@ -4,6 +4,8 @@
 **Type:** framework restructuring / Bronze Age substrate anchor revision
 **Relevant to:** Bronze Age substrate interlude (Section II — the major restructure), ref 164 (horse domestication as Big Bang — now superseded), ref 165 (two-phase framework scope — phase boundary moves), ref 184 (piedmont prediction — DOM2 location), ref 188 (cold killed cattle — operates on 4200 BCE event only, not DOM2-era), ref 199 (wagon and Big Bang conjunction — more right than originally credited), ref 203 (2100 BCE collapse and Sintashta inversion — becomes central, not just collapse-response)
 
+**Correction (2026-11-27):** this card's "~1500 years apart" is arithmetic drift. Its own dates, ~3300 BCE and ~2200 BCE, are about **1,100 years** apart, and that is what the interlude's interval paragraph already said. The "1500" spread from here into Chapter 1 and the interlude and was corrected in v6.2.0. The "1500" below is left as written, for the record.
+
 ## Calibration Note
 
 The framework move in this card is *forced* by the empirical evidence, not framework-internal speculation. The Librado et al. 2021 *Nature* study and its 2024 follow-up establish that modern domestic horse lineage (DOM2) emerged in the lower Don-Volga region around 2200 BCE, with rapid Eurasia-wide spread after ~2000 BCE synchronous with Sintashta chariot culture. Botai horses (~3500 BCE) are now linked to the Przewalski lineage rather than DOM2; Sredny Stog bit-wear (~4000 BCE) may indicate some horse-human relationship but those horses are not in the DOM2 ancestry.

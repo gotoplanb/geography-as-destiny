@@ -34,7 +34,7 @@ So the long arc in the analogy's terms: **carry the energy, then harvest it on s
 
 - **Prologue, directly after the "survived agriculture" paragraph** (`prologue.md:34`): fire → agriculture as a constraint response (with card 368's demographic mechanism behind it) → the herd as outsourced digestion → the horse as self-refuelling converter, with the car image and the grass-stock caveat.
 - **This changes card 361's proposed landing.** Card 361 put the opening paragraph in the interlude's §II. If the prologue carries the narrative, the interlude needs only a back-reference, and Chapter 1 keeps its one clause.
-- **Gate:** card 361's structural change still goes to Charlie. The prologue paragraphs are new material, so they ship as a minor release.
+- **Shipped in v6.2.0 (2026-11-27)** as two prologue paragraphs, a back-reference in interlude §II, and a clause plus endnote in Chapter 1. The prose uses the adjusted car (it charges from the ground it stands on, one charge per patch per season) and the pasture-limit caveat. Remount strings and the Lindner and Flores cases stay in the card, not the prologue.
 
 ## Sources
 

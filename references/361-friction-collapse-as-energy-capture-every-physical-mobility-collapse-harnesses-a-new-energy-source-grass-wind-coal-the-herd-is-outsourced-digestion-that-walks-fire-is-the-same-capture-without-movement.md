@@ -73,11 +73,11 @@ Beta's line still holds for the last row: the horse is the first converter that 
 
 Card 369's gradient (porridge, milling, refining) does *not* go here. It is the calorie-processing branch, and it runs toward Chapter 2 and card 349, not toward mobility.
 
-**Gate:** this is still a structural change to a published category. It goes to Charlie first, and it ships as a minor release.
+**Integrated in v6.2.0 (2026-11-27).** The narrative went into the prologue (card 370). The interlude got a back-reference, and Chapter 1 got its one clause plus an endnote. No Charlie gate: the dissertation has been defended, and the book now evolves through releases.
 
 ## Status
 
-Card 360 (fire) is promoted from a standalone stub to the limiting case of this card. The integration path above is proposed, not yet reviewed by Charlie.
+Card 360 (fire) is promoted from a standalone stub to the limiting case of this card. The integration path above shipped in v6.2.0.
 
 ## Sources
 

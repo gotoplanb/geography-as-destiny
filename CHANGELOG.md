@@ -2,6 +2,22 @@
 
 Version history for *Geography as Destiny*. Each version corresponds to a git tag and a built epub. The colophon and title page of the epub display the version that built them.
 
+## v6.2.0 — 2026-11-27
+
+**Minor: the prologue gains a bridge from fire to the horse, written as energy capture. Chapter 1 and the Bronze Age interlude get matching back-references. Also a dating correction. Interior stays at 424 pages.**
+
+**The prologue bridge.** Two new paragraphs follow "We did not invent agriculture. We survived agriculture." They trace a longer story about energy:
+- **Fire**, hundreds of thousands of years earlier, starts moving digestive work outside the body.
+- **Agriculture** continues it. Grain porridge allows earlier weaning and shorter birth intervals, so farming populations outgrew foraging ones even though individual farmers were shorter and sicker. The paragraph states the probabilistic point plainly: agriculture spread because the faster-growing population tended to take contested ground, not because farming was a better life.
+- **The herd** turns grass people cannot eat into milk and meat. The wagon (~3300 BCE) lets a household follow it.
+- **The domestic horse** (~2200 BCE) makes the converter a vehicle. The modern image is an electric car that charges from the ground it drives over, one charge per patch per season.
+
+The horse made logistics local and removed the supply line. The paragraph also carries the caveat that keeps the analogy honest: grass is a stock a herd can graze down, so the limit moves into the pasture rather than disappearing. It closes on the railroad reversing the trick by hauling coal to the frontier. Sources: cards 360, 361, 368, 369, 370.
+
+**Chapter 1** adds one clause to the physical-mobility category: each collapse captured an energy source already in the landscape but out of human reach (grass, wind, coal). Endnote ch1-37 now cites cards 361 and 370. **The interlude's §II** gets a matching sentence pointing back to the prologue.
+
+**Correction: the two Bronze Age collapses were ~1,100 years apart, not ~1,500.** The text dated them to ~3300 BCE and ~2200 BCE, but four passages (Chapter 1, and the interlude three times) called the gap "approximately 1500 years." The interlude's own interval paragraph already gave ~1100. The 1500 came from card 204, which now carries a correction note. The argument is unchanged.
+
 ## v6.1.0 — 2026-11-14
 
 **Minor: the prologue's MCP paragraph now tells readers how to use the knowledge base while they read, not only that it exists. Interior stays at 424 pages.**
