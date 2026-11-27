@@ -52,9 +52,32 @@ The horse's distinct contribution is speed and reach at ~2200 BCE (the DOM2 char
 2. **It brings fire, cooking and the herd inside the framework without stretching it.** Fire is no longer outside the scope; it sits at the zero-movement end of the energy-capture axis, at a timescale that makes it substrate (card 360).
 3. **It is structural, so it goes to Charlie before prose.** Re-grounding a published category is a structural decision. If it holds, Chapter 1's "physical mobility" paragraph gains one clause: *each of these captured an energy source already in the landscape.* By the project's release rules that would be a minor release, not a patch.
 
+## Integration path (added 2026-11-27)
+
+**Source:** Dave, Beta, 2026-11-27, after card 369. Dave proposed this as the route for bringing the Paleolithic fire cards (360, 369) into the horse "big bang" without a separate fire section. Beta's framing was: *the horse isn't the first external digester; it's the first one that moves faster than the humans do.*
+
+**Beta's progression skips the book's own first collapse.** Beta went straight from fire to ruminants to the horse, and said the horse is where "movement gets decoupled from the food supply." In the book, that decoupling happens around **3300 BCE with the wagon and the ruminant herd** (interlude §II, cards 204 and 268). The household follows the converter at walking pace, and the base camp disappears. The horse's contribution around **2200 BCE** is speed and reach. So the progression has four steps, each moving more of the work outside the human body:
+
+| Step | Converter | Movement | Scale | Book's status |
+|---|---|---|---|---|
+| Fire / cooking | the hearth | none | hundreds of thousands of years | substrate (card 360) |
+| Ruminant domestication | sheep, goats, cattle (about 8000 BCE) | herded, but tied to a base | millennia | precondition |
+| Wagon + herd | ruminants, with the wagon carrying the household | the household moves at walking pace | ~3300 BCE | **first friction collapse** |
+| DOM2 horse | the horse, which is both converter and vehicle | faster than humans; carries a rider | ~2200 BCE | **second friction collapse** |
+
+Beta's line still holds for the last row: the horse is the first converter that is also faster than the people using it. It just isn't the first converter that moves.
+
+**Where it would land.** Two small insertions, no new section:
+1. **Interlude §II ("Two Friction Collapses"), as an opening paragraph:** the herd as outsourced digestion that walks, with fire as the limiting case where the energy is captured with no movement at all. Then the two collapses, read as steps on this axis.
+2. **Chapter 1's physical-mobility paragraph (the "three categories" passage):** one clause, *each of these captured an energy source already in the landscape*, as proposed above.
+
+Card 369's gradient (porridge, milling, refining) does *not* go here. It is the calorie-processing branch, and it runs toward Chapter 2 and card 349, not toward mobility.
+
+**Gate:** this is still a structural change to a published category. It goes to Charlie first, and it ships as a minor release.
+
 ## Status
 
-Card 360 (fire) is promoted from a standalone stub to the limiting case of this card.
+Card 360 (fire) is promoted from a standalone stub to the limiting case of this card. The integration path above is proposed, not yet reviewed by Charlie.
 
 ## Sources
 
