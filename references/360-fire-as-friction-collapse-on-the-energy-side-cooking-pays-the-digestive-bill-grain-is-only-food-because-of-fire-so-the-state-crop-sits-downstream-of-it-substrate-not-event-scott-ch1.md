@@ -35,6 +35,8 @@ Stub. Hold it until Scott's later chapters either make the grain–fire link or 
 
 **Superseded framing (same day):** the energy-side/movement-side split above was too clean. Card 361 replaces it: physical-mobility friction collapses are themselves energy captures (grass, wind, coal), and fire is the same capture with no movement attached. This card now serves as 361's limiting case.
 
+**Extended (2026-11-27):** card 369 treats cooking as the first step of an external-digestion gradient: fire → grinding and porridge → milling and refining, ending at card 349's cheap calories.
+
 ## Sources
 
 - James C. Scott, *Against the Grain: A Deep History of the Earliest States* (Yale, 2017), Ch. 1 (Dave's reading)

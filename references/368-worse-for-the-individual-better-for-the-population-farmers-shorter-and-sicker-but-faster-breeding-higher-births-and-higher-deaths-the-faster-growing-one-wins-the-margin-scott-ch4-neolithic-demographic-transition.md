@@ -18,6 +18,8 @@ Foragers had the better individual life: they were taller, ate more varied food,
 
 "Cereals biologically induce earlier ovulation" is a weaker version of the claim. Check whether Scott cites a study for it.
 
+**Follow-up (card 369):** the weaning explanation unifies the two halves of this card. The same soft porridge that shortens birth intervals is iron- and protein-poor infant food, so the extra births and the deficiency skeletons may come from one dietary change, not two trends that coincide. The link to the anemia markers is contested.
+
 **The numbers: the "0.14 → 0.28" is probably a growth rate in percent per year, slightly misheard.** Only one reading fits the "4x over 5,000 years" that Dave heard:
 
 | Annual growth rate | Multiple after 5,000 years |
