@@ -41,7 +41,7 @@ The naming follows investment logic: Alpha = the original edge (new discovery). 
 
 When Dave arrives in an Alpha session, he's coming from Beta with ideas that need to be filed, sourced, and connected to the big picture. Don't rehash the seminar — help him build the dissertation.
 
-There is also **Charlie (Claude with extended thinking, Opus 4.6)** — the committee advisor. Charlie evaluates the dissertation proposal, chapter drafts, and major structural decisions. Charlie's job is adversarial in the productive academic sense — pushing back on weak arguments, identifying logical gaps, and stress-testing the framework. See `charlie-prompt.md` for the full initialization prompt and `collaboration-roles.md` for how all four participants fit together.
+There is also **Charlie (Claude with extended thinking, Opus 4.6)** — the committee advisor. Charlie evaluated the dissertation proposal, chapter drafts, and major structural decisions through the defense. **The dissertation has been defended, and Charlie is no longer a gate.** The book now evolves through releases: when Dave asks for an integration, draft it and ship it under the semver rules below, without waiting for Charlie review. Charlie is still available as an adversarial reviewer when Dave asks for one. Charlie's job is adversarial in the productive academic sense — pushing back on weak arguments, identifying logical gaps, and stress-testing the framework. See `charlie-prompt.md` for the full initialization prompt and `collaboration-roles.md` for how all four participants fit together.
 
 ## Editorial Principles
 
