@@ -39,6 +39,7 @@ The corollary, developed at length in *The Art of Not Being Governed*, is that e
 - His treatment of pastoralists and mobility, for the Comanche read-across.
 - The "barbarians as refugees" material, for the Anti-Hero chapter's reframe.
 - The Pollan potato-servant passage ("who domesticated whom") — exact wording, page, and the endnote. Does it cite a Pollan weeding passage, or the *Botany of Desire* bumblebee introduction? Card 367.
+- Ch. 4 demography — the growth-rate figures (heard as "0.14 → 0.28", likely 0.014% → 0.028%/yr), the fertility mechanism and its citation, and the 4M / 5M / 100M world-population series (p. 96 per a review). Card 368.
 
 ---
 
