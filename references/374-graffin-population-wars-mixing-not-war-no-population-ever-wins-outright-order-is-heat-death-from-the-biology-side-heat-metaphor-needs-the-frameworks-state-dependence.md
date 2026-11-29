@@ -1,7 +1,7 @@
 # Graffin, *Population Wars* — Mixing, Not Conquest; No Population Ever Wins Outright / "Order Is Heat Death" from the Biology Side / The Heat Metaphor Needs the Framework's State-Dependence
 
 **Source:** Dave, Alpha session, 2026-11-29, recalling Greg Graffin, *Population Wars: A New Perspective on Competition and Coexistence* (St. Martin's/Dunne, 2015). Dave found it intriguing but hadn't brought anything over before. This is the first Graffin card. It is to be included in the post-Scott prose pass.
-**Reading lineage:** this is the book that led Dave to Scott's *Against the Grain*. So cards 365–373 come from a reading path that started here. Graffin (2015) predates Scott (2017), so the link is the subject (domestication and agriculture as population interactions), or a citation to one of Scott's earlier books (*Seeing Like a State*, 1998; *The Art of Not Being Governed*, 2009), not a citation of *Against the Grain*.
+**Reading lineage (corrected 2026-11-29):** Dave read this book first, and Scott's *Against the Grain* came next. But Graffin didn't recommend Scott. The suggestion came from a Claude session Dave was having about Graffin's ideas, and no cards were filed from that session. So cards 365–373 come from a path that went Graffin → conversation with an AI → Scott (card 027).
 **Type:** connection / source triangulation (biology-side support for existing framework cards)
 **Relevant to:** cards 239 (order is heat death), 267 (Reich: mixture is fundamental), 283 (anti-eugenics: terrain selects institutions regardless of genome), 260 (Reich rejects the single genetic-flip narrative), 368 (the faster-growing population takes the margin), 188 and 319 (climate forcing and the steppe pump), 136 (convergence without coordination); Chapter 1 (the distribution); the anti-eugenic commitment
 
@@ -37,6 +37,26 @@ The book should lean on the conclusion and the mixing evidence (Reich), not on G
 **4. "No extinction ever took 100%" needs its magnitude.** The worst, the end-Permian about 252 million years ago, killed somewhere around 80–90%-plus of marine species, by varying estimates. Life went on, so the claim holds. But that scale is hundreds of millions of years and refers to *species*, not peoples. The human-scale version is the Reich record. Turnovers like the Yamnaya and Neolithic replacements left much of the earlier ancestry in the blend (cards 267, 270), whereas a mass extinction removes species outright. Don't let the deep-time image stand in for the human evidence. *(End-Permian figures from memory; verify.)*
 
 **5. Calibration: "add heat, things spread; remove heat, they recede" doesn't match the framework's climate record as stated.** In the book, **cold** drove the Yamnaya outward: the 4200 BCE cold event killed cattle and pushed the steppe out (card 188). The 4.2 ka drought **concentrated** Sintashta inward. The framework's position is that climate forcing is *state-dependent*: a system building up pressure discharges outward under stress, and an overextended one pulls inward (interlude §II). So the right reading of Graffin's heat isn't temperature. It is **energy throughput or a pressure differential**: more usable energy, or a steeper gradient, means more movement and mixing. Stated that way, it matches cards 223 and 319 and is the same thermodynamic vocabulary the book already uses.
+
+## Calibration from Dave (2026-11-29): competition at one level, cooperation at the other
+
+Dave's correction to the framing above: **both are true, at different scales.**
+- **The micro level, play by play, is competition.** A virus isn't being altruistic. It isn't collaborating with its host; it exploits it, because that's what replicators do.
+- **The macro outcome is cooperation.** The variation that competition produces is what lets organisms become more complex and more cooperative over time. Viral DNA that once exploited its host is now part of the host's genome.
+
+That resolves the dispute in the fact-check rather than taking a side:
+- **Barash is right about the mechanism.** Selection works through competition, gene against gene.
+- **Graffin is right about the result.** What accumulates looks like coexistence and integration.
+
+It is a question of **what level you're looking at**, which is card 364's point about scale (macro history coarse-grains away what micro history turns on). Dave's view is that the competition-versus-cooperation question is more philosophical than scientific: it depends on where you draw the frame.
+
+**The zero-sum point:** competition at the micro level doesn't make the macro game zero-sum. Dave's example is the Cold War. The US didn't have to destroy the Soviet Union in order to exist, and the rivalry ended without one side being eliminated. That matches card 267's point that turnovers leave ancestry in the blend.
+
+**The "35% of our DNA is viral" figure needs correcting:**
+- **About 8%** of the human genome is endogenous retroviruses, the remains of viruses that inserted into germ-line cells (Human Genome Project, 2001).
+- **About half the genome is transposable elements** more broadly. Some of those may have viral ancestry, but most aren't classed as virus-derived.
+
+So "35%" sits between the two well-established figures and matches neither. The clean version: *roughly 8% of our genome is recognizably viral, and about half is mobile genetic elements of the broader family.* The best example of the point is **syncytin**, a placental gene derived from a retroviral envelope gene. A former parasite became necessary for mammalian pregnancy, which is micro-level exploitation turned into macro-level cooperation. *(Figures from memory; verify against Lander et al., Nature 409, 2001, and the syncytin literature, e.g. Mi et al., Nature 403, 2000.)*
 
 ## For the prose pass
 
