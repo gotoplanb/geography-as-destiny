@@ -2,6 +2,14 @@
 
 Version history for *Geography as Destiny*. Each version corresponds to a git tag and a built epub. The colophon and title page of the epub display the version that built them.
 
+## v6.3.0 — 2026-11-29
+
+**Minor: the prologue's Alexander passage now opens with the Sumerian King List. The claim that Alexander was first is narrowed to being first to shape the record *deliberately*. Interior stays at 424 pages.**
+
+The prologue said Alexander "understood this before anyone," meaning that the record is a sender-side transmission someone can engineer. The Sumerian King List does the same about seventeen centuries earlier (composed ~2100–1900 BCE). It sets kingship down as a ledger: city, king, years reigned, totaled by dynasty. That gives claims no one could check (kingship descending from heaven, one city ruling at a time when rival dynasties in fact ruled side by side) the most checkable-looking form the culture had.
+
+The new passage keeps the distinction the cards insist on. The King List needed no plan: "A state that wrote first in order to count wrote its legitimacy as a count." Alexander's move was deliberate and personal, so the following paragraph now calls him "the first man who set out to control the narrative as deliberately as he set out to win the battle," not the first to understand it. Sources: cards 371 (writing began as legibility in Mesopotamia), 372 (the borrowed authority of the ledger), 373 (legitimation output and the power curve).
+
 ## v6.2.0 — 2026-11-27
 
 **Minor: the prologue gains a bridge from fire to the horse, written as energy capture. Chapter 1 and the Bronze Age interlude get matching back-references. Also a dating correction. Interior stays at 424 pages.**
