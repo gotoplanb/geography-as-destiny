@@ -19,7 +19,7 @@ Scott's point is that writing grew out of statecraft. Cuneiform tablets recorded
 
 So Beta's 600–700 years is the gap to *any* literature. The gap to *Gilgamesh* is more than a millennium, longer than Dave's range. If Scott gave "500 to 1,000 years," check which endpoint he meant.
 
-**Calibration:** proto-cuneiform is mostly administrative, about 85–90% of the corpus by Englund's count. The rest is **lexical lists**: standardized word lists used for training scribes, such as the *Standard Professions* list. That doesn't count against the claim, since the lists are a bureaucracy training its clerks, but "purely accounting" overstates it. *(Figure from memory; verify against Englund, in Bauer, Englund and Krebernik, Mesopotamien: Späturuk-Zeit und Frühdynastische Zeit, 1998, or the CDLI summaries.)*
+**Calibration (checked 2026-11-29):** across the whole proto-cuneiform corpus, Englund's split is about **85% administrative and 15% lexical**. The lexical texts are standardized word lists for training scribes, such as the *Standard Professions* list. But that is an average. **In the earliest phase, Uruk IV, fewer than 1% of tablets are lexical** (about a dozen against roughly 2,000 accounts). The lists come mostly in the following Uruk III phase (roughly 750). So the first writing is almost *entirely* accounting, and the scribal school appears a little later. That is stronger than the card first said. *(Englund 2011, CDLI; the OCR of the passage is garbled, so check exact wording in the original.)*
 
 **Survivorship (Beta's point, kept):** clay survives, while wood, wax, leather and papyrus mostly don't. A record dominated by ledgers is partly an effect of what lasted, which is card 064's Wald problem. It cuts the other way too, though: administrative tablets were baked, archived and counted, so they were *made* to persist. What survives is evidence of what the state chose to store.
 
@@ -30,13 +30,13 @@ The book can't treat "writing began as accounting" as general unless it holds wh
 | Origin | Earliest uses | Fits "legibility first"? |
 |---|---|---|
 | **Mesopotamia** (~3300 BCE) | Ration, grain, livestock and labour accounts; lexical lists | **Yes, clearly** |
-| **Egypt** (~3250 BCE, Abydos tomb U-j) | Labels on goods (quantities and places of origin) and royal names | **Partly:** both administration and display |
+| **Egypt** (~3320–3150 BCE, Abydos tomb U-j) | About 150 bone and ivory tags giving quantities of goods and places of origin, plus ink-inscribed vessels and sealings | **Yes, mostly.** The first layer is administrative. Royal display (serekhs, the Narmer Palette, ~3100 BCE) follows in Dynasty 0 |
 | **China** (~1250 BCE, Shang) | Oracle-bone divination; ritual bronze inscriptions | **No.** Divination comes first. State standardization comes a millennium later under Qin (221 BCE) |
-| **Mesoamerica** (~900–600 BCE, Olmec and Zapotec) | Calendar, royal names, commemorating captives and conquest | **No**, or only as political display |
+| **Mesoamerica** (Cascajal block ~900 BCE, contested; San José Mogote Monument 3 and San Andrés glyphs by ~650 BCE) | Calendar names, rulers, a sacrificed captive (Monument 3) | **No**, or only as political display |
 
-*(Egypt's independence from Mesopotamia is debated; stimulus diffusion is possible. Dates are from memory; verify.)*
+*(Egypt's independence from Mesopotamia is debated; stimulus diffusion is possible. Dates checked 2026-11-29: U-j is ~3320–3150 BCE, Naqada IIIA, and its tags are read as administrative records of goods and localities. The Cascajal block's status as writing is contested, and Mora-Marín (2024) puts Monument 3 no later than 650 BCE.)*
 
-**Result: the claim holds strongly for one origin, partly for a second, and fails for two.** The defensible version is narrower:
+**Result: the claim holds for two origins (Mesopotamia clearly, Egypt mostly) and fails for two (China, Mesoamerica).** The two that fit are also the two closest in time and space, which is why Egypt's independence matters. If Egyptian writing was stimulated by Mesopotamia, the count of independent fits falls to one. The defensible version is narrower:
 
 > Writing's first use was shaped by what the early state needed to see or show. In Mesopotamia, a granary-based state needed to *count*, so it wrote ledgers. In Shang China, a state whose authority ran through royal divination needed to *consult*, so it wrote questions to ancestors. In Mesoamerica, rulers needed to *display*, so they wrote names, dates and captives. Expression and storytelling came later almost everywhere.
 
