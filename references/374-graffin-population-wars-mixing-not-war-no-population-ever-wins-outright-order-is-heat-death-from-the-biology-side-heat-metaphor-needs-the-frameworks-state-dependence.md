@@ -52,11 +52,38 @@ It is a question of **what level you're looking at**, which is card 364's point 
 
 **The zero-sum point:** competition at the micro level doesn't make the macro game zero-sum. Dave's example is the Cold War. The US didn't have to destroy the Soviet Union in order to exist, and the rivalry ended without one side being eliminated. That matches card 267's point that turnovers leave ancestry in the blend.
 
-**The "35% of our DNA is viral" figure needs correcting:**
-- **About 8%** of the human genome is endogenous retroviruses, the remains of viruses that inserted into germ-line cells (Human Genome Project, 2001).
-- **About half the genome is transposable elements** more broadly. Some of those may have viral ancestry, but most aren't classed as virus-derived.
+## The viral and mobile-element contribution, researched (2026-11-29)
 
-So "35%" sits between the two well-established figures and matches neither. The clean version: *roughly 8% of our genome is recognizably viral, and about half is mobile genetic elements of the broader family.* The best example of the point is **syncytin**, a placental gene derived from a retroviral envelope gene. A former parasite became necessary for mammalian pregnancy, which is micro-level exploitation turned into macro-level cooperation. *(Figures from memory; verify against Lander et al., Nature 409, 2001, and the syncytin literature, e.g. Mi et al., Nature 403, 2000.)*
+**Marked as a prose candidate** for the next version, as one or two paragraphs comparing micro and macro perspectives in biology with micro and macro history. It belongs to the post-Scott pass.
+
+**The figures:**
+- **About 8%** of the human genome is endogenous retroviruses (ERVs): the remains of retroviruses that infected germ-line cells and were inherited from then on (Lander et al., *Nature* 409, 2001; Bannert & Kurth, *Genome Biology*, 2001).
+- **About 45%** is transposable elements of all kinds, the 2001 figure. A 2019 re-analysis on newer reference sequences puts it at **about 52%**. Most of these are non-retroviral retrotransposons (L1, Alu, SVA), related to retroviruses in mechanism but not descended from infections.
+- **So "35% viral" should become:** *about 8% recognizably viral, and about half the genome mobile genetic elements of the broader family.* Reviews note that the true share of retroelements is probably higher than what can be recognized, because old insertions decay beyond recognition.
+
+**Keep the word precise.** "Viral" means ERVs. "Mobile element" or "transposon" means the larger set. Two of the best examples below come from transposons, not viruses. The point survives (genomic parasites turned into host machinery), but the wording should match.
+
+**The examples, ranked by strength of evidence:**
+
+| Strength | Case | Former parasite → host function |
+|---|---|---|
+| **Established** | **Syncytin** (Mi et al., *Nature* 403, 2000) | A retroviral envelope gene (HERV-W env) now fuses placental cells. **It was captured independently many times:** different syncytins in primates, muroid rodents, rabbits, carnivores and tenrecs. Each lineage domesticated a *different* virus for the *same* job. |
+| **Established** | **Interferon enhancers** (Chuong, Elde & Feschotte, *Science* 351, 2016) | ERV regulatory sequences became the switches for the innate immune response to infection. Lineage-specific ERVs spread interferon-inducible enhancers independently across mammal genomes. The invader's own control elements now regulate the defence against invaders. |
+| **Strong; a retrotransposon, not a virus** | **Arc** (Pastuzyn et al., *Cell* 172, 2018) | A learning-induced neuronal gene descended from a Ty3/gypsy retrotransposon Gag. It still assembles virus-like capsids that carry RNA between neurons. Its role in memory consolidation is established, but "memories formed by an ancient virus" goes too far. |
+| **Strong; a DNA transposon, not a virus** | **RAG1/RAG2** (Kapitonov & Jurka 2005; Huang et al., *Cell* 2016, ProtoRAG in amphioxus) | The enzymes that shuffle antibody and T-cell receptor genes in V(D)J recombination descend from a Transib transposon. The source of RAG2 is still unresolved. |
+| **Contested** | **Viral eukaryogenesis** (Bell 2001; revisited 2020, 2022) | The hypothesis that the cell nucleus descends from a large DNA virus. It is a minority view, and other models are favoured. **This is probably the claim reviewers faulted Graffin for presenting as settled.** Don't use it. |
+
+## What the historical comparison would be (for the prose pass, not prose yet)
+
+- **Micro, play by play:** every insertion was an exploitation event. A parasite copied itself at the host's expense, which is Dave's "viruses aren't altruistic."
+- **Macro, over tens of millions of years:** what remains is integration. Placentas, immune switches and neuronal transport are built from former invaders.
+- **The historical analogue** is the book's distinction between event history and the long view (card 364). Conquest is the micro event; the blend is the macro outcome (card 267).
+
+**Two structural parallels the framework already has:**
+1. **Syncytin's repeated independent capture is convergence without coordination** (cards 001, 136). The same function was reached separately in each lineage from whatever invader was available. That matches card 372's claim that legitimacy texts take the form each state's writing had available.
+2. **Interferon enhancers taken from the invader's own toolkit** parallel absorbing the conqueror's or the frontier's technology into the defence. That is the middleware-rebuild pattern in card 217. *(The analogy is suggestive only. Test it in the pass before it carries any weight.)*
+
+**Name the magnitude:** these integrations play out over **tens of millions of years**. History plays out over centuries and millennia. The parallel is in the *shape* (exploitation at the event scale, integration at the long scale), not the mechanism. The prose must say so, or it reads as biological determinism, which the book rejects.
 
 ## For the prose pass
 
@@ -71,4 +98,10 @@ So "35%" sits between the two well-established figures and matches neither. The 
 - Kirkus review: https://kirkusreviews.com/book-reviews/greg-graffin/population-wars/print
 - D. P. Barash, "Competition and Coexistence: A Pushmi-Pullyu Perspective," *LA Review of Books*: https://lareviewofbooks.org/article/competition-and-coexistence-a-pushmi-pullyu-perspective/
 - D. Reich, *Who We Are and How We Got Here* (Pantheon, 2018), via card 267
+- E. S. Lander et al., "Initial sequencing and analysis of the human genome," *Nature* 409 (2001); N. Bannert & R. Kurth, *Genome Biology* 2 (2001): https://link.springer.com/doi/10.1186/gb-2001-2-6-reviews1017
+- S. Mi et al., "Syncytin is a captive retroviral envelope protein involved in human placental morphogenesis," *Nature* 403 (2000): https://www.nature.com/articles/35001608.pdf; independent captures reviewed at https://pmc.ncbi.nlm.nih.gov/articles/PMC3758191
+- E. B. Chuong, N. C. Elde & C. Feschotte, "Regulatory evolution of innate immunity through co-option of endogenous retroviruses," *Science* 351 (2016): https://pmc.ncbi.nlm.nih.gov/articles/PMC4887275
+- E. D. Pastuzyn et al., "The Neuronal Gene Arc Encodes a Repurposed Retrotransposon Gag Protein that Mediates Intercellular RNA Transfer," *Cell* 172 (2018): https://pmc.ncbi.nlm.nih.gov/articles/PMC5884693
+- S. Huang et al., "Discovery of an Active RAG Transposon Illuminates the Origins of V(D)J Recombination," *Cell* 166 (2016): https://pmc.ncbi.nlm.nih.gov/articles/PMC5017859
+- Viral eukaryogenesis (contested): P. J. L. Bell, *J. Mol. Evol.* 53 (2001); critical context at https://www.quantamagazine.org/did-viruses-create-the-nucleus-the-answer-may-be-near-20201125/
 - Cards 136, 188, 223, 239, 260, 267, 270, 283, 319, 368
