@@ -23,6 +23,21 @@ Beta found support for points 1 and 2. The sharper evidence for point 3, borrowi
 
 **A pattern worth testing:** in each culture, the legitimacy texts may take the form of that state's *first* use of writing. Mesopotamia wrote ledgers first and recorded kingship as a ledger. Shang wrote divinations first, and Chinese legitimacy kept that shape: the Zhou **Mandate of Heaven** (from the conquest of Shang, ~1046 BCE) reads dynastic change as a verdict, and later official histories record the portents that showed the predecessor losing the mandate. *This is a hypothesis, not a finding.* It would be weakened by a state whose legitimacy texts ignore the form of its earliest writing.
 
+## Framing: selection, not strategy (Dave, 2026-11-29)
+
+Dave's follow-up: he is reading back with modern sensibilities and reasoning about motives, but none of this needs to be intentional or calculated. Different civilizations arrive at similar mechanisms at different times because geography and the available energy push them there. Dams, canals, granaries and ledgers are all ways of **holding back the receding of energy**, holding a surplus against its tendency to dissipate. The legitimacy text belongs on that list: it holds a *claim* in place the way a dam holds water.
+
+That is the project's standing position, and the card should be read through it:
+- **Card 001** (the project's first card): divination is "a compressed survival manual dressed in sacred language... You can't let this knowledge die, so you make it holy." That is form borrowing authority with no strategist involved.
+- **Card 136:** independent actors converge on the same behaviour under the same gradient, without coordination.
+- **Card 348's challenge applies directly here:** a functional explanation ("ledger-form legitimacy serves the state") is a just-so story unless it names a mechanism. Two non-intentional mechanisms are available:
+  1. **Format inertia.** Scribes trained on accounts and word lists (card 371) write *everything* in that form. The King List looks like a ledger because ledgers were what scribes knew how to write.
+  2. **Selection among states.** Dynasties whose records carried authority were more likely to hold on and to be copied. The survivors we read are the ones whose encoding worked. That is survivorship (card 064) operating on regimes, not tablets.
+
+**The magnitude makes the convergence point.** Mesopotamia (~3300 BCE), Shang China (~1250 BCE) and Mesoamerica (~900–600 BCE) are separated by **millennia**, and Mesoamerica by an ocean. Similar uses of writing at that distance can't be diffusion. They are the kind of independent replication card 001 called "an even deeper replication test than similar state forms."
+
+**Wording consequence:** "propaganda" and "control mechanism" in Dave's original points describe *function*, not intent. In prose, prefer the function words. Save the language of intent for actors who demonstrably intended it. The prologue's Alexander is exactly that case: Callisthenes was hired.
+
 ## Calibrations (Beta's, kept and dated)
 
 - **"Written form lends objectivity" is still a hypothesis.** Monumental display, the scribe's prestige and religious authority could each do the same work. The ledger-format evidence above makes the borrowed-form reading more specific, but it doesn't rule those out. A form can be adopted because it was the only genre scribes were trained in, not because it persuades. Card 371's lexical lists, the scribal training corpus, make that boring explanation real.
