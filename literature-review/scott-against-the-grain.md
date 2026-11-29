@@ -6,6 +6,8 @@ Scott (1936–2024) was Sterling Professor of Political Science and Anthropology
 
 **Status: STUB — not yet read.** Queued as the next deep read (2026-09-16). Everything below is scaffolding assembled from secondary sources while filing cards 344 and 345; none of it is verified against the text. Replace each section with the real thing on reading, and treat any claim here as provisional until a page number sits next to it.
 
+**How Dave got here:** Greg Graffin's *Population Wars* (2015) led him to this book (card 374). Graffin's book came out two years before *Against the Grain*, so it can't cite it. The bridge is the shared subject, agriculture and domestication as interactions between populations, or one of Scott's earlier books. Check Graffin's notes if the lineage matters.
+
 ---
 
 ## What it argues

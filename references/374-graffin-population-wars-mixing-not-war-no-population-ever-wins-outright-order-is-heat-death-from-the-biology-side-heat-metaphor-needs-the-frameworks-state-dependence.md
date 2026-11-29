@@ -1,6 +1,7 @@
 # Graffin, *Population Wars* — Mixing, Not Conquest; No Population Ever Wins Outright / "Order Is Heat Death" from the Biology Side / The Heat Metaphor Needs the Framework's State-Dependence
 
 **Source:** Dave, Alpha session, 2026-11-29, recalling Greg Graffin, *Population Wars: A New Perspective on Competition and Coexistence* (St. Martin's/Dunne, 2015). Dave found it intriguing but hadn't brought anything over before. This is the first Graffin card. It is to be included in the post-Scott prose pass.
+**Reading lineage:** this is the book that led Dave to Scott's *Against the Grain*. So cards 365–373 come from a reading path that started here. Graffin (2015) predates Scott (2017), so the link is the subject (domestication and agriculture as population interactions), or a citation to one of Scott's earlier books (*Seeing Like a State*, 1998; *The Art of Not Being Governed*, 2009), not a citation of *Against the Grain*.
 **Type:** connection / source triangulation (biology-side support for existing framework cards)
 **Relevant to:** cards 239 (order is heat death), 267 (Reich: mixture is fundamental), 283 (anti-eugenics: terrain selects institutions regardless of genome), 260 (Reich rejects the single genetic-flip narrative), 368 (the faster-growing population takes the margin), 188 and 319 (climate forcing and the steppe pump), 136 (convergence without coordination); Chapter 1 (the distribution); the anti-eugenic commitment
 
