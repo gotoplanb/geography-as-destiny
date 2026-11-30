@@ -54,3 +54,9 @@ The evidence-strength note above already flagged the prisoner-of-war mechanism a
 - `chapters/appendix-d/index.md:231`: "~40 years after Samarkand's reception of papermaking" dates reception to Talas.
 - `chapters/06-the-silk-road/index.md:161`: hedged ("whether through the canonical captured-papermakers narrative or through the broader … diffusion"), but "accompanied the battle's aftermath" still ties the transfer to 751. A light touch is enough. The Wald-bomber point stands and gets *stronger* (see card 228 update).
 - `[^ch6-23]`: already hedges. Add Bloom and the pre-751 paper evidence.
+
+**Draft wording, held for the post-Scott pass (Dave, 2026-11-30: "Hold").** Ship as a patch when the pass runs.
+- `appendix-d:223`: "751 CE — Battle of Talas, at the Tang's maximum western extension. The story that captured papermakers carried the craft west is a late legend; paper was already in Sogdiana by 722 (030, 054, 079, 081, 228)."
+- `appendix-d:231`: "Late 8th c. CE — Paper production established in Baghdad (030, 079)."
+- `ch6:161`: change "the paper-making technology transfer that accompanied the battle's aftermath" to "the slow westward movement of papermaking through the same corridor in the same centuries".
+- `[^ch6-23]`: add "The captured-papermakers story rests on a single eleventh-century source (al-Tha'alibi); paper was in use in Sogdiana by 722 (the Mount Mugh documents), and Bloom (*Paper Before Print*, 2001) treats the prisoner narrative as legend. The legend is itself the Wald pattern: a centuries-long diffusion remembered as one scene at a named battle."
