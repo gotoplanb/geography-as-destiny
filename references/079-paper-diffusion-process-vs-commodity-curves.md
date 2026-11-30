@@ -32,3 +32,9 @@ The knowledge existed in China the entire time. Transmission required the right 
 2. **The 650-year gap as holdout validation.** The power-projection pulse model (developed for the Han/Tang imperial cycle) predicts the timing of the paper transfer. The knowledge sat in China during low-projection periods and transferred at the moment of maximum westward push. The gap *is* the evidence, not a puzzle.
 
 3. **Rogers extended.** Rogers doesn't fully distinguish process diffusion from commodity diffusion. The framework predicts they should look systematically different. This is a contribution to diffusion theory, not just to Silk Road history.
+
+## Correction (2026-11-30): the example's dates rest on the Talas legend
+
+The process-versus-commodity distinction stands. The papermaking example as written does not: "reaches Islamic world at Talas 751", "a single prisoner who knows how to make paper", "Samarkand received papermaking in the 750s … Baghdad by the 790s, forty years". These all date reception to the prisoner story, which has a single 11th-century source and which Bloom rejects (card 030 correction; card 376).
+
+**The better version supports this card more strongly.** Sogdians used paper from the 4th century (the Ancient Letters), and Sogdiana had Chinese paper in 722 (Mount Mugh). So the **commodity curve ran for centuries before the process curve**. Islamic-world *production* rose in the later 8th century, and Baghdad was producing by around 800. Paper is the case where the two curves this card distinguishes can be seen separately, the commodity long before the recipe. Drop the "single transmission event" and the forty-year speed claim. Keep the two-curve point.
