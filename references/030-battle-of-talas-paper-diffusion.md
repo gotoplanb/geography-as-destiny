@@ -42,10 +42,10 @@ The evidence-strength note above already flagged the prisoner-of-war mechanism a
 
 - **The prisoner story has one late source.** It comes from al-Tha'alibi's *Laṭāʾif al-maʿārif* (11th century, roughly 250 years after the battle), crediting Chinese prisoners taken by Ziyad ibn Salih. Jonathan Bloom (*Paper Before Print*, Yale 2001; "Silk Road or Paper Road?") calls it without factual basis and probably metaphorical.
 - **Paper was in Sogdian hands long before 751.**
-  - The Sogdian Ancient Letters, around 313 CE, are on paper. They were found near Dunhuang, so they show Sogdians *using* paper, not making it in Sogdiana.
-  - The Mount Mugh archive near Panjakent, before 722, includes letters on paper. Devashtich's letter of 722 (B-18) is on **Chinese** paper, so it may have been imported.
+  - **Lead with this: the Mount Mugh archive near Panjakent, from before 722.** It is evidence *in Central Asia*: letters on paper inside Sogdiana, thirty years before the battle. Devashtich's letter of 722 (B-18) is on **Chinese** paper, so it may have been imported.
+  - *Supporting only:* the Sogdian Ancient Letters (around 313 CE) are on paper, but they were written by Sogdian merchants **in China** and found at a watchtower near Dunhuang. They show Sogdians using paper, not paper in use in Sogdiana. *(Beta's tightening, 2026-11-30.)*
 - **Whether paper was *made* in Samarkand before 751 is open.** Use and import are attested; local manufacture isn't (Benkato, Invisible East). So the defensible sequence is: the **commodity** arrived centuries before the **process**, and local Islamic-world production took off in the later 8th century.
-- **Baghdad production by the late 8th century is solid. A dated "mill around 794" and the Barmakid sponsorship are later attributions** and not settled (Bloom; Shatzmiller notes the chronology "remains elusive").
+- **Baghdad: keep the claim narrow.** That paper was produced in Baghdad by the late 8th century is solid, and that is the whole defensible claim. That **Talas caused it** isn't supported, and a dated "mill around 794" with Barmakid sponsorship is a later attribution (Bloom; Shatzmiller notes the chronology "remains elusive"). Prose should say "by the late eighth century" and stop there.
 
 **What survives:** the contact zone and the period, at the scale of centuries. Paper moved west along the Sogdian northern route, and Islamic-world production rose in the generations after the Tang–Abbasid frontier met. That is correlation within a window, which tolerates loose dating. Making Talas the *cause* is what the evidence doesn't support.
 
