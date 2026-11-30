@@ -85,3 +85,7 @@ Dave's data point from Cunliffe, *By Steppe, Desert, and Ocean* (~Ch. 11), indep
 2. **Completes the Chapter 4 Pax Mongolica section.** Ref 095 described the phase-dependent encoding in general terms. This card provides the specific trigger event and the causal sequence connecting the destruction to the subsequent commercial optimization.
 
 3. **Demonstrates the framework at maximum contrast with conventional narrative.** If the book can convince the reader that Genghis Khan — the most "obvious" barbarian in history — was actually operating as a commercial norm enforcer, the receiver-side methodology has proved itself on its hardest test case.
+
+## Update (2026-11-30): selective extraction was standard practice, not a Mongol peculiarity
+
+Card 376 tests skill-capture across cases: Mesopotamia, Assyria, Babylon, Sasanian Persia, Norman Sicily, Timur, the Ottomans and Imjin-war Japan. Sparing and deporting craftsmen at Samarkand was the recurring strategy of states at war, carried out here unusually systematically (Allsen's artisan colonies). What the Mongols add is scale and organization, not invention. That keeps this card's receiver-side reading and strengthens card 119's great-man stress test.
