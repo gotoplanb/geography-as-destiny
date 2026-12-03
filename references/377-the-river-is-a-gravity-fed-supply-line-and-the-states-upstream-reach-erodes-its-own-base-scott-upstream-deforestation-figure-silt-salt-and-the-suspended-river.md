@@ -53,6 +53,8 @@ The settlement boundary is hard and the extraction frontier moves. The core is f
 - **"The longer and more navigable the river, the larger the potential polity"** (Scott). This is a candidate quantitative hook for Ch. 4's river-spine model *(Scott's assertion; untested here)*.
 - **Ain Ghazal as the pre-state version:** a settlement without a river supply line hits its woodlot limit and *disperses*. A riverine state hits the same limit and *extends upstream*. The river delays the limit and makes the eventual failure larger, which is the infrastructure trap again.
 
+- **Card 296 (flood narrative), updated 2026-12-03:** the faster flood pulse after deforestation feeds the riverine flood memory, and the King List writes the flood as the state's founding reset.
+
 ## Calibration
 
 - The mechanism is Scott's, with sources. The Goldilocks resolution, the hard-boundary/moving-frontier distinction and the entropy framing are **ours**, and should be labelled that way in prose.

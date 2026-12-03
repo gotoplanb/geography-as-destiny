@@ -44,3 +44,26 @@ This is a substantive framework move with three downstream consequences.
 - Card 161 (Babel as encoded memory) — calibrated by this card; the religious-narrative-as-compressed-memory framework remains intact, but the specific flood-narrative referent is updated
 - Cards 023 (river as regression model), 071 (Goldilocks zone predictive model), 277 (thermodynamic gradient cascade) — the Goldilocks-zone apparatus this card applies to the Black Sea coastline question
 - Card 101 (process journal / Constantine calibration) — precedent for the framework's self-correction discipline on prior cards
+
+## Update (2026-12-03): the state helps make its own flood, then writes the flood as its founding (Scott Ch. 6)
+
+**Source:** Dave, Beta seminar, 2026-12-03, on Scott's deforestation passage. Filed as an update here rather than a new card, because this card already holds Options 2 and 3.
+
+**1. The flood referent is partly man-made (connects card 377).** Scott: forests of oak, beech and pine held the late-winter rains and released them slowly from May. Clearing "released the rains and the silt they carried far more quickly, making for a faster and more violent flood pulse." Silt raises the riverbed until the river becomes "exceptionally erratic, jumping from one channel to another." Pre-state precedent: Jericho, in the mid-ninth millennium BCE: "The enemy was flood water and mud flows" (Mithen). *Calibration (Beta):* the Tigris and Euphrates flooded violently anyway. Spring snowmelt from the Taurus and Zagros peaks in April–May, too late for winter sowing and dangerous to the ripening crop, and the Tigris is the more erratic of the two. Deforestation **amplified** a naturally dangerous system, and the size of that effect can't be measured. That strengthens Option 2: the riverine flood experience was recurrent, and the state's own upstream extraction made it worse.
+
+**2. The archaeological flood layers aren't one event.** Flood deposits at **Shuruppak** and **Kish** fall around the end of the Jemdet Nasr period, roughly 2900 BCE. Shuruppak is the home city of the flood hero (Ziusudra / Utnapishtim), which is suggestive. **Woolley's famous "flood" layer at Ur is much earlier,** in the Ubaid period, and doesn't line up with the others. Beta's list put all three at around 2900; that's corrected here. The record shows **several local river floods at different times**, which suits Option 2 better than any single catastrophe would. *(Standard summary; verify against Mallowan, "Noah's Flood Reconsidered," Iraq 26, 1964.)*
+
+**3. Scott himself floats the Younger Dryas** as a possible source of folk memory of a "great flood." This card's terrain logic, and Dave's instinct ("it doesn't have to be the Younger Dryas"), prefer recurrent riverine floods: the people who wrote the story down were the people living through the floods. Note the disagreement with Scott explicitly if it reaches prose.
+
+**4. Better than "stay": the flood as the state's founding reset (connects cards 372, 373).** The Sumerian King List divides history at the flood: "After the flood had swept over, and the kingship had descended from heaven, the kingship was in Kish." The flood becomes the moment when the current order is **divinely re-established**. That puts Option 3 more precisely. The myth's state function is *legitimacy*, an origin reset written in the ledger form of card 372, more than social control in general.
+
+**5. Dave's dispersal hypothesis: kept, labelled as a hypothesis, with the testable version.**
+- *Dave's version:* river disasters push people to disperse, and religion gives them a reason to stay.
+- *Problems (Beta):*
+  - The myths don't say "stay." In *Atrahasis* the gods nearly wipe out humanity and then impose controls on population: barren women, infant death, celibate priestesses *(Dalley's translation; check the passage)*. The lesson is "the gods control the river; keep them satisfied."
+  - Flood stories also exist in **societies without states**, so the state isn't needed to produce the myth.
+  - "Religion exists to keep people in place" is a functional explanation that's hard to test.
+- *Testable version:* **leaving was expensive, not just discouraged.** Fleeing meant giving up canals, cleared fields and claims, which is card 345's exit cost and the infrastructure the state held. Scott confirms the pull to leave was real: states hit by sudden disasters "go out like a light, though much of the population may survive by flight and dispersal." The stay-side tools were probably coercion, debt and sunk investment (cards 345, 375), with religion as one reinforcement among several.
+- *Status:* a hypothesis about flood myths and sedentary lock-in, with the King List as the evidence handle. Not a claim.
+
+**The loop, our synthesis:** upstream extraction (card 377) → fiercer floods → flood memory → a King List that restarts kingship after the flood → legitimacy for the state that runs the extraction. The state contributes to the disaster that its founding text then turns into its charter. Keep this probabilistic and labelled as ours.
