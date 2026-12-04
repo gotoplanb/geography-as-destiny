@@ -44,6 +44,7 @@ The corollary, developed at length in *The Art of Not Being Governed*, is that e
 - Ch. 4 demography — the growth-rate figures (heard as "0.14 → 0.28", likely 0.014% → 0.028%/yr), the fertility mechanism and its citation, and the 4M / 5M / 100M world-population series (p. 96 per a review). Card 368.
 - Ch. 5 unfree labour: the task list, captive origins (the "mountain + woman" sign), the herd categories, and skill-capture. Pattern-level; card 375. The 9,000 headcount is unsourced and kept as calibration only. Print page numbers are still needed.
 - Ch. 6 ecocide: the print page of Figure 14 (upstream deforestation from a state centre) and the source of the fifteen-kilometre firewood limit. Card 377.
+- Ch. 7 tribes as administrative fiction: the paragraph has no endnote (Scott's own claim); check Barfield's dynastic cycle and the Mongol anomaly in *Perilous Frontier* Ch. 1. Cards 175, 211.
 - Writing as statecraft — his figure for the gap between administrative cuneiform and literature (heard as "500 to 1,000 years before *Gilgamesh*"), which endpoint it runs to, and its source. Card 371.
 
 ---
@@ -67,4 +68,3 @@ The corollary, developed at length in *The Art of Not Being Governed*, is that e
 - **`rogers-diffusion-of-innovations.md`** — escape crops are an adoption decision made *against* an S-curve, chosen for illegibility rather than advantage. An interesting inversion of Rogers' five attributes.
 - **Cards 344, 345** — the appropriability and exit-cost pair this book anchors.
 - **Companion volume:** *The Art of Not Being Governed* (2009). Card 345 uses it for Zomia and escape crops. Likely worth reading as a pair, in which case it gets its own file.
-- Ch. 7 tribes as administrative fiction: the paragraph has no endnote (Scott's own claim); check Barfield's dynastic cycle and the Mongol anomaly in *Perilous Frontier* Ch. 1. Cards 175, 211.
