@@ -67,3 +67,4 @@ The corollary, developed at length in *The Art of Not Being Governed*, is that e
 - **`rogers-diffusion-of-innovations.md`** — escape crops are an adoption decision made *against* an S-curve, chosen for illegibility rather than advantage. An interesting inversion of Rogers' five attributes.
 - **Cards 344, 345** — the appropriability and exit-cost pair this book anchors.
 - **Companion volume:** *The Art of Not Being Governed* (2009). Card 345 uses it for Zomia and escape crops. Likely worth reading as a pair, in which case it gets its own file.
+- Ch. 7 tribes as administrative fiction: the paragraph has no endnote (Scott's own claim); check Barfield's dynastic cycle and the Mongol anomaly in *Perilous Frontier* Ch. 1. Cards 175, 211.

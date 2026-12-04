@@ -76,3 +76,30 @@ Three additions to the framework's apparatus:
 That is the sedentary nationalism projection mechanism in four sentences. The framework now has the mechanism named, an exemplar case (Iroquois), a catalog of related cases, and a clear detection methodology. Every future historical case the framework analyzes can be checked for this encoding error — and where the error is operating, the framework can recover what the labeled entity actually was beneath the imposed unity.
 
 Anthony provides the Iroquois example in chapter 6 of *The Horse, the Wheel, and Language* as an illustration of the robust-frontier mechanism's universality. The framework receives the example and adds it to the encoding-error catalog. Another Wald bomber hiding in a tribal name. The framework's apparatus reads it.
+
+---
+
+## Update (2026-12-04): the state doesn't just mislabel, it names in order to rule (Scott, *Against the Grain*, Ch. 7)
+
+**Source:** Dave, Beta seminar, 2026-12-04, near the end of Scott. Checked against Scott's text and endnotes.
+
+**Whose line it is.** It's Scott's own, not Cunliffe's: "Tribes are, in the first instance, an administrative fiction of the state; tribes begin where states end," and "it would be more accurate to say that states preceded tribes and, in fact, largely invented them as an instrument of rule." The paragraph carries **no endnote**. Cunliffe appears nearby only on the Mediterranean raiding millennium and the Mycenaean flight from the palaces. Beta's guess that Scott leans on Morton Fried here is unconfirmed: Fried is not in Scott's bibliography. Ferguson and Whitehead (*War in the Tribal Zone*, 1992) are cited, but in the shadow-empire passage (n. 252), not here.
+
+**What Scott adds to this card.** Card 175 treats the label as a *passive* observer's error: the sedentary eye collapses a plural frontier into one name. Scott describes the *active* version:
+- Rome and the Tang used tribes as **territorial units of administration**. Many tribal names were place names (a valley, a range of hills, a stretch of river), or descriptions (Scott glosses Cimbri as "robbers"; *the etymology is disputed, don't lean on it*).
+- The state needed someone to hold accountable, so it **found or appointed a chief**: the Chinese *tusi* system, "using barbarians to rule barbarians," with titles and privileges for the chief and responsibility for "his people."
+- **The fiction can become real.** Courts, tribute, land records and native officials institutionalize it, and "a 'people' originally conjured out of whole cloth by administrative fiat might come to adopt that fiction as a conscious, even defiant, identity."
+
+So the projection is also **performative**: an administrative name can produce the group it names. That is ethnogenesis by administration, and it connects to card 076 (Sogdian identity) from the other direction: there an identity dissolved, here one is manufactured.
+
+**Catalog additions.** Scott's list of names that convey "an impression of cohesion and cultural identity that is usually wildly at odds with the facts": Amorites, Scythians, Xiongnu, Mongols, Alamanni, Huns, Goths, Junghars. Scythian and Goth are already in this card's catalog. Amorite, Xiongnu, Alamanni, Hun and Junghar are candidates. All were "loose confederacies of disparate peoples brought together briefly for military purposes and then characterized by the threatened state as a 'people.'"
+
+**Why the confederations were loose (Scott).** Pastoralists have "remarkably flexible kinship structures," taking in and shedding members as pasture, herds and tasks (including war) require, and, being manpower-hungry like states, they absorb refugees and captives into the lineage. Card 375's captive-taking has a steppe mirror.
+
+**Calibration (Beta's hedge, kept).** Kinship groups predate the state. What the state creates is the *scale* of organization and the *ethnonym*, not small kin groups. "States invented tribes" is Scott's deliberate overstatement and should be quoted as his. The confederation-formation half of this argument belongs to card 211 (see its 2026-12-04 update).
+
+**Dictation note:** Dave's "the Mongols and the Hans" is almost certainly **Huns**, which is on Scott's list. Han is the sedentary side of the Xiongnu pairing.
+
+**Where it would land (post-Scott pass):** Chapter 6's Comanche confederation reading, and anywhere the book uses a confederation name as a unit. One sentence on administrative naming would sharpen the encoding-error point. No prose now (batch-pass rule).
+
+**Sources:** Scott, *Against the Grain* (Yale, 2017), Ch. 7, the paragraphs between nn. 226 and 227; checked against [the full text](https://theanarchistlibrary.org/library/james-c-scott-against-the-grain.html), 2026-12-04. Cards 076, 211, 316, 358, 375.

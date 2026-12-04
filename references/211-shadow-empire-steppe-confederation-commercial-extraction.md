@@ -130,3 +130,28 @@ The framework reads steppe confederations as structural responses to specific se
 The Xiongnu were running the framework's Mode A playbook in 200 BCE. The Mongols ran Mode A then B. The Comanche ran B+C. The Sogdians ran C. Same mechanism. Different modes. Different conditions. Identical structural reasoning across two and a half millennia.
 
 Geography as destiny operating on mobile-pastoralist political economy through the sedentary-frontier conditions the terrain produces and the confederations adapt to.
+
+---
+
+## Update (2026-12-04): no strong neighbour, no confederation? Scott and Kradin say mostly yes; the exceptions sharpen the rule
+
+**Source:** Dave, Beta seminar, 2026-12-04, Scott, *Against the Grain*, Ch. 7. Dave's claim: large tribal confederations exist only because sedentary states do; small groups confederate at specific moments to raid or resist, and without a strong central state there is no reason to.
+
+**Scott's support, with his sources.** Scott cites this card's anchor directly: Barfield's "shadow empire" (n. 250, "The Shadow Empires," 2001) and *The Perilous Frontier* (1992). He also cites Barfield's "Tribe and State Relations: The Inner Asian Perspective" (1990). The strongest statement is **Nikolay Kradin's** (n. 253): "The degree of centralization among nomads is in direct proportion to the extent of the neighboring agricultural civilization." Kradin dates imperial organization on the steppe to after the mid-first millennium BCE, in the era of the great agrarian empires, and lists pairs that **rise and fall together**: Xiongnu and Han, the Türk Khaganate and Tang, Huns and Rome, the Sea Peoples and Egypt, and perhaps the Amorites and the Mesopotamian city-states. Confederations "tend to disappear when their host collapses." Mounted pastoralist confederations were "a 'state in waiting.'"
+
+**Scott names his own exception.** The Yuan and the Manchu (Qing) "do not count in this series, as they swallow the sedentary kingdom rather than disappearing."
+
+**Where Dave's version needs tightening.** "Needs a *strong* state" is too narrow. "Needs a large, reachable prize and pressure from it" fits better:
+- **Xiongnu (card 358):** Modu took power in **209 BCE**, the same year the uprisings against Qin began. The strong state supplied the pressure (Meng Tian drove the Xiongnu from the Ordos around 215 BCE). Its wobble supplied the opening.
+- **Mongols:** Temüjin unified the steppe against a **divided** north China (Jin, Xi Xia and Southern Song), helped by the end of Jin's long policy of setting steppe tribes against one another. In Barfield's own cycle, as best I recall it, steppe empires pair with unified native dynasties, and conquest dynasties from Manchuria (Xianbei, Khitan, Jurchen, Manchu) arise during Chinese disorder, with the Mongols as the anomaly. *From memory; verify against Barfield, Perilous Frontier, Ch. 1.*
+- **Comanche:** a confederation built against Spanish New Mexico and its trade, consistent with the rule (Hämäläinen, cited by Scott at n. 251).
+
+**Internal drivers are real too (Beta's hedge, kept).** Di Cosmo and Kradin both give steppe politics its own dynamics. Climate is one: the tree-ring study of Pederson et al. (*PNAS* 2014) links an unusually wet, warm stretch in central Mongolia in 1211–1225 to the Mongol rise. The sedentary neighbour raises the probability of confederation and sets its scale. It doesn't decide the timing alone.
+
+**The framework restatement (ours).** A rich, concentrated sedentary state creates a gradient. Confederation is the coordination cost the steppe pays to climb it, and it pays only when the prize is large and close. That makes Dave's "ebb and flow" a correlation of scales across the frontier, which is Kradin's proportionality, plus a phase lag at the moments the host wobbles.
+
+**Housekeeping from card 358:** that card noted Barfield is credited by name in only one card while his concept carries twenty. Scott's citations (nn. 13, 238, 250, 253) give the post-Scott pass a second route to the attribution.
+
+**Where it would land (post-Scott pass):** Chapter 6 (Comanche) and Chapter 7 (Mongols), as a sentence pairing confederation scale with the scale of the neighbour, plus the Mongol exception. No prose now.
+
+**Sources:** Scott, *Against the Grain*, Ch. 7 and nn. 249–253; N. Kradin, "Nomadic Empires in Evolutionary Perspective" (Scott n. 253, p. 504); T. Barfield, *The Perilous Frontier* (1989/1992), "Tribe and State Relations" (1990), "The Shadow Empires" (2001); P. Hämäläinen, *The Comanche Empire* (2008); N. Di Cosmo, *Ancient China and Its Enemies* (2002); N. Pederson et al., "Pluvials, droughts, the Mongol Empire, and modern Mongolia," *PNAS* 111 (2014). Cards 175, 358.
