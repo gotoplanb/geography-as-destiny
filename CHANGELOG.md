@@ -2,6 +2,47 @@
 
 Version history for *Geography as Destiny*. Each version corresponds to a git tag and a built epub. The colophon and title page of the epub display the version that built them.
 
+## v6.4.0 — 2026-12-04
+
+**Minor: the first integration pass from James C. Scott's *Against the Grain*. New material in Chapters 1, 2a, 4, 6, 9 and 10, a new Appendix A entry, the held Talas correction, and two missing print glyphs fixed. Interior grows from 424 to 428 pages, so the cream spine is now 1.070in.**
+
+Cards from the Scott reading were held back until the book was finished. This release ships the ones that were sourced and ready. The rest wait on verification.
+
+**Chapter 4, the river spine.**
+- **Grain and the tax collector (card 344).** Grain ripens all at once, above ground, in a field that cannot move, so an official can see it, measure it and take a share.
+- **Captive labour (card 375).** Much of the hardest lowland work was done by people brought down from the hills and from east of the Tigris, and the scribes tallied them in the same categories as the state's herds. This is stated as a pattern, deliberately without headcounts.
+- **The extraction frontier (card 377, with the flood pulse from 296).** The hard upstream boundary limits where people settle, not what the state reaches. Logging moved upstream, and the bill came back down as silt in the canals, faster floods, salt in the fields and, on the Yellow River, a river raised above its own plain. The mechanism is Scott's. The split between a fixed settlement boundary and a moving extraction frontier is labelled as the book's reading.
+- **Two lines softened to probabilistic language.** "The only remaining option" becomes "the likeliest outcome", since leaving stayed possible but grew more expensive. "Exit is impossible" becomes "exit is expensive" (card 345).
+
+**Skill-capture as forced diffusion (card 376).**
+- **Chapter 1.** Process knowledge travels at the speed of people, and states repeatedly shortened the wait by taking the people.
+- **Chapter 10.** The Mongol talent strategy was a standard state-building practice that runs from Assyria through Timur to the Ottomans at Tabriz. The Mongols ran it at greater scale and more systematically, which makes Genghis an outlier on a distribution, not an inventor.
+- **Appendix A, new entry 22.** "When Captured Skill Becomes Transferred Skill" is a labelled hypothesis: capture moves the carriers, and whether the craft takes root depends on what the receiver supplies.
+
+**Chapter 2a: confederation scale and names (cards 211, 175).** The steppe template recurs, but its scale rises and falls with the sedentary neighbour, as in Kradin's proportionality and Barfield's shadow empires. Most confederation names were a threatened state's labels. Barfield is now cited in the prose.
+
+**Chapter 9 (cards 344, 345).** The Plains economy failed both conditions that make an economy governable: its output could not be appropriated, and exit was cheap. So the state removed it instead of taxing it.
+
+**Correction: Talas (cards 030, 079, 228).** The story that captured papermakers carried the craft west after 751 rests on a single eleventh-century source, and paper was in use in Sogdiana by 722. Chapter 6 and its note now say so. Appendix D's entries for Talas and for Baghdad paper are reworded, and the legend is named as the same survivorship pattern the passage describes.
+
+**Smaller changes.**
+- The prologue's King List sentence adds the second descent of kingship "after the flood had swept over."
+- Appendix D gains a 209 BCE entry: Modu takes power the same year the uprising against Qin begins (card 358). This moves it off the 210 line, where it had been misdated.
+- Chapter 6's "the more you dam the river" gains a note on the suspended Yellow River.
+
+**Fixes.**
+- The ≈ and ↔ symbols had no glyph in the print font and were dropping out of the printed book (Ch2, Ch7, Appendix A, Appendix D). They are replaced, and the print build now runs with no missing-character warnings.
+- Two broken card links are fixed (Ch1 to card 319, Ch9 to card 014).
+
+**Not in this release.** These wait on verification:
+- card 350 (lines, not nodes), pending confirmation of Wolters' "mandala"
+- card 362 (the Ubaid marshes)
+- cards 363–365
+- card 374 (the retrovirus point)
+- card 357 (the Inka)
+
+**Page count.** The interior is now 428 pages. The printed book is still v6.0.0 at 422 pages. The next KDP upload needs a cover rebuild to a 1.070in spine, and `cover/kdp.json` records both sets of numbers.
+
 ## v6.3.0 — 2026-11-29
 
 **Minor: the prologue's Alexander passage now opens with the Sumerian King List. The claim that Alexander was first is narrowed to being first to shape the record *deliberately*. Interior stays at 424 pages.**
